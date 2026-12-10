@@ -23,10 +23,10 @@ Prototype → test → learn → refine, fast. I'd rather put a working thing in
 
 ### Stopping AI slop in a fast-paced world
 
-- **[should-we-build-this](https://github.com/abamevans/should-we-build-this):** a six-question gate to stop idea slop before anyone opens a prototype.
-- **[designer-agent-rules](https://github.com/abamevans/designer-agent-rules):** the rules, prompts, and conventions I use to stop interface slop while AI coding agents build.
-- **[design-review-checks](https://github.com/abamevans/design-review-checks):** automated pull-request checks that catch system, accessibility, and copy slop.
-- **[definition-of-done](https://github.com/abamevans/definition-of-done):** a written launch bar that pairs automated checks with human sign-off.
+- **[should-we-build-this](https://github.com/adamevansdesign/should-we-build-this):** a six-question gate to stop idea slop before anyone opens a prototype.
+- **[designer-agent-rules](https://github.com/adamevansdesign/designer-agent-rules):** the rules, prompts, and conventions I use to stop interface slop while AI coding agents build.
+- **[design-review-checks](https://github.com/adamevansdesign/design-review-checks):** automated pull-request checks that catch system, accessibility, and copy slop.
+- **[definition-of-done](https://github.com/adamevansdesign/definition-of-done):** a written launch bar that pairs automated checks with human sign-off.
 
 ### Toolbox
 
